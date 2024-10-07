@@ -1,1 +1,1 @@
-Welcome to the proyecto24-ga01 wiki!
+¡Bienvenidos a nuestra práctica 1 de GPS!
