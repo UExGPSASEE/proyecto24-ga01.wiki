@@ -3,7 +3,7 @@
 ## Acceso a otras páginas
 
 1. [Introducción compañía](./1.-introducción-compañía)
-1. [Contexto del proyecto e idea de negocio](./2.Contexto-del-Proyecto-idea-negocio)
+1. [Contexto del proyecto e idea de negocio](./2.-Contexto-del-proyecto-e-idea-de-negocio)
 1. [Métricas de éxito](./3-métricas-éxito)
 1. [Objetivos](./4-objetivos)
 1. [Planificación de la capacidad](./5-planificación-capacidad)
