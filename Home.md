@@ -18,7 +18,7 @@
 10. [Épicos](./10.-Épicos)
 11. [Historias de Usuario](./11.-Historias-de-Usuario)
 12. [Requisitos obtenidos](./12.-Requisitos-Obtenidos)
-13. [Relación entre los Requisitos](./13.-Requisitos-entre-los-Requisitos)
+13. [Relación entre los Requisitos](./13.-Relación-entre-los-Requisitos)
 14. [Requisitos fuera de alcance](./14.-Requisitos-Fuera-de-Alcance)
 15. [Product Backlog](./15.-Product-Backlog)  
 
