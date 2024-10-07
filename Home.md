@@ -1,4 +1,8 @@
+---
+
 ¡Bienvenidos a nuestra práctica 1 de GPS!
+
+---
 
 ## Acceso a otras páginas
 
@@ -16,8 +20,12 @@
 14. [Requisitos fuera de alcance](./14.-Requisitos-Fuera-de-Alcance)
 15. [Product Backlog](./15.-Product-Backlog)  
 
+---
+
 Realizada por:  
-Samuel Gómez Grande  
-Sergio Durán Pérez  
-Jesús Moruno Muñozo  
-Adrián Ramos Caballero
+SAMUEL GÓMEZ GRANDE  
+SERGIO DURÁN PÉREZ  
+JESÚS MORUNO MUÑOZ  
+ADRIÁN RAMOS CABALLERO
+
+---
