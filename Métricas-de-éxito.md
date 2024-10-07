@@ -1,0 +1,6 @@
+Para determinar el éxito del proyecto de la plataforma de reproducción de contenido multimedia, se evaluarán una serie de indicadores clave de rendimiento y objetivos estratégicos a corto, mediano y largo plazo. A continuación, se describen los factores más relevantes que se tendrán en cuenta para valorar el proyecto como exitoso:
+* Cumplimiento de los requisitos funcionales y no funcionales: Uno de los primeros factores de éxito será si el proyecto cumple con todos los requisitos funcionales y no funcionales definidos en la planificación.
+* Adopción y Retención de usuarios: El crecimiento y la retención de usuarios serán indicadores clave para determinar si la plataforma está generando valor y alcanzando su público objetivo. 
+* Satisfacción del usuario: La satisfacción del usuario será fundamental para valorar el éxito del proyecto. Será valorada mediante encuestas de satisfacción y la valoración del propio contenido realizado por los usuarios.
+* Rentabilidad y Monetización: El éxito del proyecto también se valorará en función de su capacidad para generar ingresos y ser rentable.
+* Soporte Técnico y Mantenimiento: El éxito del proyecto también se medirá en función de la calidad del soporte técnico y la efectividad del mantenimiento del sistema.
