@@ -26,7 +26,7 @@
 
 Anexo 1. [Gráficas de Viabilidad](https://docs.google.com/spreadsheets/d/1cgbn-eckn3--S0BjkFcIj84DYNqcffU1oRC-pPiEeO4/edit?gid=1503294329#gid=1503294329)
 
-Anexo 2. [Toma de Decisiones](./Anexo.-Toma-de-Decisiones)
+Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 
 ---
 
