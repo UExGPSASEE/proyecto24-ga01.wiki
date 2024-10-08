@@ -24,9 +24,9 @@
 16. [Planificación y Coste del Proyecto](./16.-Planificación-y-Coste-del-Proyecto)
 17. [Conclusiones](./17.-Conclusiones)
 
-[Gráficas de Viabilidad](https://docs.google.com/spreadsheets/d/1cgbn-eckn3--S0BjkFcIj84DYNqcffU1oRC-pPiEeO4/edit?usp=drive_link)
+[Anexo 1. Gráficas de Viabilidad](https://docs.google.com/spreadsheets/d/1cgbn-eckn3--S0BjkFcIj84DYNqcffU1oRC-pPiEeO4/edit?usp=drive_link)
 
-[Anexo. Toma de Decisiones](./Anexo.-Toma-de-Decisiones)
+[Anexo 2. Toma de Decisiones](./Anexo.-Toma-de-Decisiones)
 
 ---
 
