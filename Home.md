@@ -21,10 +21,10 @@
 13. [Relación entre los Requisitos](./13.-Relación-entre-los-Requisitos)
 14. [Requisitos fuera de alcance](./14.-Requisitos-Fuera-de-Alcance)
 15. [Product Backlog](./15.-Product-Backlog)  
-16. Planificación y Coste del Proyecto(./16.-Product-Backlog)
-17. Conclusiones(./17.-Product-Backlog)
+16. [Planificación y Coste del Proyecto](./16.-Planificación-y-Coste-del-Proyecto)
+17. [Conclusiones](./17.-Conclusiones)
 
-Anexo. Toma de Decisiones
+[Anexo. Toma de Decisiones](./)
 
 ---
 
