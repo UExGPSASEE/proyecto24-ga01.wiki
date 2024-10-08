@@ -1,1 +1,0 @@
-[EXCEL](https://docs.google.com/spreadsheets/d/1cgbn-eckn3--S0BjkFcIj84DYNqcffU1oRC-pPiEeO4/edit?usp=drive_link)
