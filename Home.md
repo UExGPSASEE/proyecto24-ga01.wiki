@@ -32,11 +32,11 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 ## Práctica 2
 
 1. [Introducción](./1.-Introducción-Práctica-2)
-2. Corrección del Proyect Libre
-3. Inicialización del Proyecto
-4. Creación del Backlog
-5. Asignación de Historias de Usuario y Épicas
-6. Conclusiones
+2. [Corrección del Proyect Libre](./2.-Corrección-del-ProjectLibre)
+3. [Inicialización del Proyecto](./3.-Inicialización-del-Proyecto)
+4. [Creación del Backlog](./4.-Creación-del-Backlog)
+5. [Asignación de Historias de Usuario y Épicas](./5.-Asignación-de-Historias-de-Usuario-y-Épicas)
+6. [Conclusiones](./6.-Conclusiones-Práctica-2)
 
 ## Acceso a otras páginas
 
