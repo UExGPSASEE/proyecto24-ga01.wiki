@@ -39,8 +39,8 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 6. [Conclusiones](./6.-Conclusiones-Práctica-2)
 
 ## Acceso a otras páginas
-
-[Acta de Reunión 30_09_2024](https://drive.google.com/file/d/1D_AdwXoRmV3gDMV3piVKPazDt3kRqBpF/view)
+### Actas de Reuniones
+[30_09_2024](https://drive.google.com/file/d/1D_AdwXoRmV3gDMV3piVKPazDt3kRqBpF/view)
 
 
 ---
