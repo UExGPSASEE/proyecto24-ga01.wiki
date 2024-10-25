@@ -7,7 +7,7 @@
 ## Prácticas
 
 <details>
-  <summary style="font-size:500%">Práctica 1</summary>
+  <summary>Práctica 1</summary>
   <br>
 
 **Contenido de Práctica 1:**
@@ -37,7 +37,7 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 </details>
 
 <details>
-  <summary style="font-size:500%">Práctica 2</summary>
+  <summary>Práctica 2</summary>
   <br>
 
 **Contenido de Práctica 1:**
@@ -53,7 +53,7 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 
 ## Acceso a otras páginas
 <details>
-  <summary style="font-size:500%">Actas de Reuniones</summary>
+  <summary>Actas de Reuniones</summary>
   <br>
 
 * [Reunión 30_09_2024](https://drive.google.com/file/d/1D_AdwXoRmV3gDMV3piVKPazDt3kRqBpF/view)
