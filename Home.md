@@ -31,7 +31,7 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 
 ## Práctica 2
 
-1. Introducción
+1. [Introducción](./1.-Introducción-Práctica-2)
 2. Corrección del Proyect Libre
 3. Inicialización del Proyecto
 4. Creación del Backlog
