@@ -67,7 +67,8 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 
 ---
 
-Realizada por:  
+**Realizada por:**
+  
 SAMUEL GÓMEZ GRANDE  
 SERGIO DURÁN PÉREZ  
 JESÚS MORUNO MUÑOZO  
