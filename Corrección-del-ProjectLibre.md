@@ -1,0 +1,3 @@
+Lo primero que se realizó fue la corrección de la planificación en el ProjectLibre ya que había algunos aspectos que debían ser corregidos.
+Para ello, esta tarea ha sido realizada por el Sr. Blanco, Sergio Durán Pérez (Scrum Master). Principalmente, su trabajó fue realizar una serie de ajustes del archivo de ProjectLibre para que el calendario ofrecido por el software se correspondiera con la capacidad del equipo. Además, se adaptaron las fechas de inicio y finalización del desarrollo para que se adaptaran al comienzo de la práctica 3.
+Tal y como se podrá visualizar en Jira, el comienzo del sprint 1 está programado para comenzar el 28 de octubre a las 15:30 y el fin del sprint 4 será el 22 de noviembre a las 19:00. 
