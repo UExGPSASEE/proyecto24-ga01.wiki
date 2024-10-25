@@ -4,7 +4,13 @@
 
 ---
 
-## Práctica 1
+## Prácticas
+
+<details>
+  <summary style="font-size:500%">Práctica 1</summary>
+  <br>
+
+**Contenido de Práctica 1:**
 
 1. [Introducción compañía](./1.-introducción-compañía)
 2. [Contexto del proyecto e idea de negocio](./2.-Contexto-del-proyecto-e-idea-de-negocio)
@@ -28,8 +34,11 @@ Anexo 1. [Gráficas de Viabilidad](https://docs.google.com/spreadsheets/d/1cgbn-
 
 Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 
+</details>
 
-## Práctica 2
+<details>
+  <summary style="font-size:500%">Práctica 2</summary>
+  <br>
 
 1. [Introducción](./1.-Introducción-Práctica-2)
 2. [Corrección del Proyect Libre](./2.-Corrección-del-ProjectLibre)
@@ -38,14 +47,21 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 5. [Asignación de Historias de Usuario y Épicas](./5.-Asignación-de-Historias-de-Usuario-y-Épicas)
 6. [Conclusiones](./6.-Conclusiones-Práctica-2)
 
+</details>
+
 ## Acceso a otras páginas
-### Actas de Reuniones
+<details>
+  <summary style="font-size:500%">Actas de Reuniones</summary>
+  <br>
+
 * [Reunión 30_09_2024](https://drive.google.com/file/d/1D_AdwXoRmV3gDMV3piVKPazDt3kRqBpF/view)
 * [Reunión 05_10_2024](https://drive.google.com/file/d/1TRsC133t-VRcqc7YPRoQT-Juu0sx9sCG/view)
 * [Reunión 07_10_2024](https://drive.google.com/file/d/1HwiCAon11gcwvy8k9uSyDFZ_-00xinyk/view)
 * [Reunión 14_10_2024](https://drive.google.com/file/d/1Qrf2BGymckl54KYEYn-9Vl1A9O4mvVYD/view)
 * [Reunión 19_10_2024](https://drive.google.com/file/d/1aehUTTiYi65RvJrMk4Y9gtOqtXg3VFRy/view)
 * [Reunión 21_10_2024](https://drive.google.com/file/d/1jPPi90TdVR0oZ5clwu6mtZ-JA_FM5d8G/view)
+
+</details>
 
 ---
 
