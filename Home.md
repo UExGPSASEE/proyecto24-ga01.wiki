@@ -40,7 +40,7 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
   <summary>Práctica 2</summary>
   <br>
 
-**Contenido de Práctica 1:**
+**Contenido de Práctica 2:**
 
 1. [Introducción](./1.-Introducción-Práctica-2)
 2. [Corrección del Proyect Libre](./2.-Corrección-del-ProjectLibre)
