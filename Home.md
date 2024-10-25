@@ -4,8 +4,6 @@
 
 ---
 
-## Acceso a otras páginas
-
 ## Práctica 1
 
 1. [Introducción compañía](./1.-introducción-compañía)
@@ -40,6 +38,7 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 5. Asignación de Historias de Usuario y Épicas
 6. Conclusiones
 
+## Acceso a otras páginas
 
 ---
 
