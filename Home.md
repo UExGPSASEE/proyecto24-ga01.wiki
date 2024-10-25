@@ -40,7 +40,6 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 5. Asignación de Historias de Usuario y Épicas
 6. Conclusiones
 
-Anexo 1. Actas de Reunión
 
 ---
 
