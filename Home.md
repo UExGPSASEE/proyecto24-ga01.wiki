@@ -40,7 +40,7 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 
 ## Acceso a otras páginas
 
-[Acta de Reunión 30_09_2024](https://drive.google.com/drive/u/1/folders/1omW5fsIsZfgANEGQvFar3BuJgaecUVZq)
+[Acta de Reunión 30_09_2024](https://drive.google.com/file/d/1D_AdwXoRmV3gDMV3piVKPazDt3kRqBpF/view)
 
 
 ---
