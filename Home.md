@@ -1,10 +1,12 @@
 ---
 
-¡Bienvenidos a nuestra práctica 1 de GPS!
+¡Bienvenidos a la documentación del proyecto de GPS del grupo GA01!
 
 ---
 
 ## Acceso a otras páginas
+
+## Práctica 1
 
 1. [Introducción compañía](./1.-introducción-compañía)
 2. [Contexto del proyecto e idea de negocio](./2.-Contexto-del-proyecto-e-idea-de-negocio)
@@ -27,6 +29,18 @@
 Anexo 1. [Gráficas de Viabilidad](https://docs.google.com/spreadsheets/d/1cgbn-eckn3--S0BjkFcIj84DYNqcffU1oRC-pPiEeO4/edit?gid=1503294329#gid=1503294329)
 
 Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
+
+
+## Práctica 2
+
+1. Introducción
+2. Corrección del Proyect Libre
+3. Inicialización del Proyecto
+4. Creación del Backlog
+5. Asignación de Historias de Usuario y Épicas
+6. Conclusiones
+
+Anexo 1. Actas de Reunión
 
 ---
 
