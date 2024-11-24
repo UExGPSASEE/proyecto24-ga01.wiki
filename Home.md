@@ -58,15 +58,15 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 **Contenido de Práctica 3:**
 
 1. [Introducción Práctica 3](./1.-Introducción-Práctica-3)
-2. [Preparación del entorno de GitHub](./2.-Corrección-del-ProjectLibre)
-3. [Preparación del entorno de Jira](./3.-Inicialización-del-Proyecto)
-4. [Sprint 1](./4.-Creación-del-Backlog)
-5. [Sprint 2](./5.-Asignación-de-Historias-de-Usuario-y-Épicas)
-6. [Implementación de Git en nuestro proyecto](./6.-Conclusiones-Práctica-2)
-7. [Informes del Proyecto](./6.-Conclusiones-Práctica-2)
-8. [Gestión de equipos](./6.-Conclusiones-Práctica-2)
-9. [Integración continua](./6.-Conclusiones-Práctica-2)
-8. [Integración en la rama main](./6.-Conclusiones-Práctica-2)
+2. [Preparación del entorno de GitHub](./2.-Preparación-del-entorno-de-Github)
+3. [Preparación del entorno de Jira](./3.-Preparación-del-entorno-de-Jira)
+4. [Sprint 1](./4.-Sprint-1)
+5. [Sprint 2](./5.-Sprint-2)
+6. [Implementación de Git en nuestro proyecto](./6.-Implementación-de-Git-en-nuestro-proyecto)
+7. [Informes del Proyecto](./7.-Informes-del-Proyecto)
+8. [Gestión de equipos](./8.-Gestión-de-Equipos)
+9. [Integración continua](./9.-Integración-Continua)
+10. [Integración en la rama main](./6.-Conclusiones-Práctica-2)
 
 </details>
 
