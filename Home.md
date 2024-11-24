@@ -57,12 +57,16 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 
 **Contenido de Práctica 3:**
 
-1. [Introducción](./1.-Introducción-Práctica-3)
-2. [Corrección del Proyect Libre](./2.-Corrección-del-ProjectLibre)
-3. [Inicialización del Proyecto](./3.-Inicialización-del-Proyecto)
-4. [Creación del Backlog](./4.-Creación-del-Backlog)
-5. [Asignación de Historias de Usuario y Épicas](./5.-Asignación-de-Historias-de-Usuario-y-Épicas)
-6. [Conclusiones](./6.-Conclusiones-Práctica-2)
+1. [Introducción Práctica 3](./1.-Introducción-Práctica-3)
+2. [Preparación del entorno de GitHub](./2.-Corrección-del-ProjectLibre)
+3. [Preparación del entorno de Jira](./3.-Inicialización-del-Proyecto)
+4. [Sprint 1](./4.-Creación-del-Backlog)
+5. [Sprint 2](./5.-Asignación-de-Historias-de-Usuario-y-Épicas)
+6. [Implementación de Git en nuestro proyecto](./6.-Conclusiones-Práctica-2)
+7. [Informes del Proyecto](./6.-Conclusiones-Práctica-2)
+8. [Gestión de equipos](./6.-Conclusiones-Práctica-2)
+9. [Integración continua](./6.-Conclusiones-Práctica-2)
+8. [Integración en la rama main](./6.-Conclusiones-Práctica-2)
 
 </details>
 
