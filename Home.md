@@ -78,6 +78,7 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 * [Reunión 14_10_2024](https://drive.google.com/file/d/1Qrf2BGymckl54KYEYn-9Vl1A9O4mvVYD/view)
 * [Reunión 19_10_2024](https://drive.google.com/file/d/1aehUTTiYi65RvJrMk4Y9gtOqtXg3VFRy/view)
 * [Reunión 21_10_2024](https://drive.google.com/file/d/1jPPi90TdVR0oZ5clwu6mtZ-JA_FM5d8G/view)
+* [Reunión 28_10_2024](https://drive.google.com/file/d/1a-_45qzsQdX4bwWqTx4bMnQVCPTL3rEW/view)
 
 </details>
 
