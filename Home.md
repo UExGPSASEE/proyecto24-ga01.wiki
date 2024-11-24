@@ -66,7 +66,7 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 7. [Informes del Proyecto](./7.-Informes-del-Proyecto)
 8. [Gestión de equipos](./8.-Gestión-de-Equipos)
 9. [Integración continua](./9.-Integración-Continua)
-10. [Integración en la rama main](./6.-Conclusiones-Práctica-2)
+10. [Integración en la rama main](./10.-Integración-en-la-rama-main)
 
 </details>
 
