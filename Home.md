@@ -86,6 +86,8 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 
 1. [Introducción análisis Frotend](./1.-Introducción-análisis-Frotend)
 2. [Cambios en el YAML](./2.-Cambios-en-el-YAML)
+3. [Añadir Sonar-Project.Properties](./3.-Añadir-Sonar‐Project.Properties)
+
 </details>
 </details>
 
