@@ -88,14 +88,20 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 </details>
 
 3. [Análisis del código de Visualization](./3.-Análisis-del-código-de-Visualization)
-                                                                                                             
-4. Análisis del código de User
+<details>                                                                                                             
+<summary>4. Análisis del código de User</summary>
+ <br>
+
+1. [Introducción Análisis User](./1.-Introducción-Análisis-User)
+2. [Configuración SonarQube](./2.-Configuración-SonarQube)
+3. [Problemas encontrados y solucionados](./3.-Problemas-encontrados‐y-solucionados)
+4. [Resultados Obtenidos](./4.-Resultados-obtenidos)
 
 <details>
   <summary>5. Análisis del código de Frontend</summary>
   <br>
 
-1. [Introducción análisis Frotend](./1.-Introducción-análisis-Frontend)
+1. [Introducción análisis Frontend](./1.-Introducción-análisis-Frontend)
 2. [Cambios en el YAML](./2.-Cambios-en-el-YAML)
 3. [Añadir Sonar-Project.Properties](./3.-Añadir-Sonar‐Project.Properties)
 4. [Mejoras de código](./4.-Mejoras-de-código)
