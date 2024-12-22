@@ -83,7 +83,7 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 <details>
   <summary>5. Análisis del código de Frontend</summary>
   <br>
-  1. [Introducción análisis Frotend](./1.-Introducción-análisis-Frotend)
+  1. [Integración en la rama main](./10.-Integración-en-la-rama-main)
 </details>
 </details>
 
