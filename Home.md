@@ -75,8 +75,7 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
   <br>
 
 **Contenido de Práctica 4:**
-
-1. Introducción
+1. [Introducción](./1.-Introducción-Práctica-4)
 2. Análisis del código de Content
 3. Análisis del código de Visualization
 4. Análisis del código de User
