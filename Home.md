@@ -85,6 +85,7 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
   <br>
 
 1. [Introducción análisis Frotend](./1.-Introducción-análisis-Frotend)
+2. [Cambios en el YAML](./2.-Cambios-en-el-YAML)
 </details>
 </details>
 
