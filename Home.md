@@ -94,7 +94,7 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 
 1. [Introducción Análisis User](./1.-Introducción-Análisis-User)
 2. [Configuración SonarQube](./2.-Configuración-SonarQube)
-3. [Problemas encontrados y solucionados](./3.-Problemas-encontrados‐y-solucionados)
+3. [Problemas encontrados y solucionados](./3.-Problemas-encontrados-y-solucionados)
 4. [Resultados Obtenidos](./4.-Resultados-obtenidos)
 
 </details>
