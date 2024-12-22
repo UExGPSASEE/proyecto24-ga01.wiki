@@ -80,7 +80,7 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 2. Análisis del código de Content
 3. Análisis del código de Visualization
 4. Análisis del código de User
-5. Análisis del código de Frontend
+**5. Análisis del código de Frontend**
 
 </details>
 
