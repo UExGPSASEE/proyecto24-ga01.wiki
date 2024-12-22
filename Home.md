@@ -95,7 +95,7 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
   <summary>5. Análisis del código de Frontend</summary>
   <br>
 
-1. [Introducción análisis Frotend](./1.-Introducción-análisis-Frotend)
+1. [Introducción análisis Frotend](./1.-Introducción-análisis-Frontend)
 2. [Cambios en el YAML](./2.-Cambios-en-el-YAML)
 3. [Añadir Sonar-Project.Properties](./3.-Añadir-Sonar‐Project.Properties)
 4. [Mejoras de código](./4.-Mejoras-de-código)
