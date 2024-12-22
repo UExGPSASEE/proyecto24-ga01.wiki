@@ -70,6 +70,21 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 
 </details>
 
+<details>
+  <summary>Práctica 4</summary>
+  <br>
+
+**Contenido de Práctica 4:**
+
+1. Introducción
+2. Análisis del código de Content
+3. Análisis del código de Visualization
+4. Análisis del código de User
+5. Análisis del código de Frontend
+
+</details>
+
+
 
 ## Acceso a otras páginas
 <details>
