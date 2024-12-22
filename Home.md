@@ -81,7 +81,7 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
   <br>
 
 1. [Introducción análisis Content](./1.-Introducción-análisis-Content)
-2. [Configuración de SonarCloud](./2.-Canfiguración-de-SonarCloud)
+2. [Configuración de SonarCloud](./2.-Configuración-de-SonarCloud)
 3. [Mejoras de código](./3.-Mejoras-de-código)
 4. [Visualización de resultados](./4.-Visualización-de-resultados)
 
