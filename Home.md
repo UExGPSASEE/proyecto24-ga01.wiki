@@ -86,8 +86,11 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 4. [Visualización de resultados](./4.-Visualización-de-resultados)
 
 </details>
-3. Análisis del código de Visualization                                                                                                              
+
+3. Análisis del código de Visualization
+                                                                                                             
 4. Análisis del código de User
+
 <details>
   <summary>5. Análisis del código de Frontend</summary>
   <br>
