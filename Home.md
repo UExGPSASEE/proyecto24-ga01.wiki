@@ -97,6 +97,7 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 3. [Problemas encontrados y solucionados](./3.-Problemas-encontrados‐y-solucionados)
 4. [Resultados Obtenidos](./4.-Resultados-obtenidos)
 
+</details>
 <details>
   <summary>5. Análisis del código de Frontend</summary>
   <br>
@@ -108,9 +109,8 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 5. [Visualización de resultados](./5.-Visualización-de-resultados)
 
 </details>
+
 </details>
-
-
 
 ## Acceso a otras páginas
 <details>
