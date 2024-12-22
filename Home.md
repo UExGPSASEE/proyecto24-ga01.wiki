@@ -87,7 +87,7 @@ Anexo 2. [Toma de Decisiones](./Anexo-2.-Toma-de-Decisiones)
 
 </details>
 
-3. Análisis del código de Visualization
+3. [Análisis del código de Visualization](./3.-Análisis-del-código-de-Visualization)
                                                                                                              
 4. Análisis del código de User
 
